@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+_chk/
+cte_dec/
+tools/gfdtool/bin/
+tools/gfdtool/obj/
+*.bak

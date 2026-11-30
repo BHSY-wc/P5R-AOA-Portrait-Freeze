@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>gfdtool</AssemblyName>
+    <NoWarn>MSB3277;CS0169</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="GFDLibrary">
+      <HintPath>D:\ModMaker\tools\gfdstudio\app\GFDLibrary.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="CopyGfdDeps" AfterTargets="Build">
+    <ItemGroup>
+      <Deps Include="D:\ModMaker\tools\gfdstudio\app\*.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(Deps)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

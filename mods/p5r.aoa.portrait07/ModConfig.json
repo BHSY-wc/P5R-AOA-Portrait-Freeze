@@ -1,0 +1,31 @@
+{
+  "ModId": "p5r.aoa.portrait07",
+  "ModName": "总攻击 0:07 定格立绘替换",
+  "ModAuthor": "冰寒石英",
+  "ModVersion": "1.0",
+  "ModDescription": "替换 BATTLE/GUI/BKSK_P_BC0001~0007/0009/0010.DDS —— 总攻击 0:07 那张 1024x1024 DXT1 红底立绘。与 0:13 的演出替换（p5r.aoa.portrait）互相独立，可以单独装/卸。",
+  "ModDll": "",
+  "ModIcon": "",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "",
+  "PluginData": null,
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "reloaded.universal.fileemulationframework",
+    "reloaded.universal.fileemulationframework.bf",
+    "crifs.v2.hook",
+    "p5rpc.modloader"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p5r.exe"
+  ],
+  "ProjectUrl": ""
+}
