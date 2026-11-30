@@ -1,5 +1,2 @@
-*.EPL binary
-*.DDS binary
-*.PNG binary
-*.epl binary
-*.dds binary
+# 全部按原始字节入库，不做换行转换（mod 文件必须和成品逐字节一致）
+* -text
